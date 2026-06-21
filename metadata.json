@@ -1,0 +1,11 @@
+{
+  "name": "المنصة الرعاية الصحية والذكية",
+  "description": "منصة متكاملة للرعاية الصحية الذكية وإدارة العيادات الافتراضية مع استشارات الذكاء الاصطناعي وجدول المواعيد والملفات الطبية والوصفات الرقمية.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

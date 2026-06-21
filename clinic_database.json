@@ -1,0 +1,133 @@
+{
+  "appointments": [
+    {
+      "id": "7",
+      "patientName": "sanal",
+      "specialty": "د. سليمان خالد (الطب الباطني والغدد الصماء)",
+      "date": "2026-05-24",
+      "time": "09:44 م",
+      "status": "مؤكد",
+      "type": "استشارة نصية",
+      "cost": 150
+    },
+     {
+      "id": "8",
+      "patientName": "sanal",
+      "specialty": "د. سليمان خالد (الطب الباطني والغدد الصماء)",
+      "date": "2026-05-24",
+      "time": "10:00 ص",
+      "status": "مؤكد",
+      "type": "استشارة نصية",
+      "cost": 150
+    },
+    {
+      "id": "6",
+      "patientName": "salar",
+      "specialty": "د. سليمان خالد (الطب الباطني والغدد الصماء)",
+      "date": "2026-05-24",
+      "time": "09:44 م",
+      "status": "مؤكد",
+      "type": "زيارة حضورية",
+      "cost": 150
+    },
+    {
+      "id": "5",
+      "patientName": "salar",
+      "specialty": "د. سليمان خالد (الطب الباطني والغدد الصماء)",
+      "date": "2026-05-24",
+      "time": "09:44 م",
+      "status": "مؤكد",
+      "type": "استشارة نصية",
+      "cost": 150
+    },
+    {
+      "id": "1",
+      "patientName": "أحمد العتيبي",
+      "specialty": "القلب والأوعية الدموية",
+      "date": "2026-05-26",
+      "time": "10:00 ص",
+      "status": "مؤكد",
+      "type": "استشارة بالفيديو",
+      "cost": 150
+    },
+    {
+      "id": "2",
+      "patientName": "سارة الشمري",
+      "specialty": "الأطفال وحديثي الولادة",
+      "date": "2026-05-26",
+      "time": "11:30 ص",
+      "status": "مؤكد",
+      "type": "استشارة بالفيديو",
+      "cost": 120
+    },
+    {
+      "id": "3",
+      "patientName": "محمد الهاشمي",
+      "specialty": "الطب الباطني",
+      "date": "2026-05-27",
+      "time": "01:00 م",
+      "status": "قيد الانتظار",
+      "type": "مراجعة تقرير",
+      "cost": 80
+    },
+    {
+      "id": "4",
+      "patientName": "ريما الدوسري",
+      "specialty": "الجلدية والتجميل",
+      "date": "2026-05-28",
+      "time": "04:15 م",
+      "status": "مؤكد",
+      "type": "استشارة بالفيديو",
+      "cost": 180
+    }
+  ],
+  "patientQueue": [
+    {
+      "id": "Q1",
+      "patientName": "خالد الحربي",
+      "tickerNumber": "A-12",
+      "status": "في العيادة الافتراضية الآن",
+      "estTime": "الآن",
+      "complaint": "صداع حاد مع دوار"
+    },
+    {
+      "id": "Q2",
+      "patientName": "مريم العسيري",
+      "tickerNumber": "A-13",
+      "status": "التالي",
+      "estTime": "بعد 10 دقائق",
+      "complaint": "مراجعة فحص الدم والسكري"
+    },
+    {
+      "id": "Q3",
+      "patientName": "يوسف القحطاني",
+      "tickerNumber": "A-14",
+      "status": "منتظر",
+      "estTime": "بعد 25 دقيقة",
+      "complaint": "سعال جاف وصعوبة تنفس"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "PR-201",
+      "patientName": "أحمد العتيبي",
+      "date": "2026-05-25",
+      "medicines": [
+        "Concor 5mg - حبة صباحاً كعلاج لضغط الدم",
+        "Lipitor 20mg - حبة ليلاً لخفض الدهون"
+      ],
+      "status": "مرسلة للصيدلية"
+    }
+  ],
+  "clinicSettings": {
+    "clinicName": "المنصة الرعاية الصحية والذكية",
+    "drName": "د. سليمان خالد",
+    "specialization": "استشاري الأمراض الباطنية والغدد الصماء",
+    "isLive": true,
+    "consultationFee": 150,
+    "currency": "USD"
+  },
+  "users": {
+    "admin@clinic.com": "123456"
+  }
+}
